@@ -119,6 +119,41 @@ Model Context Protocol servers that expose the API to agents.
 
 - [bank-of-scotland-open-data](https://apis.io/servers/bank-of-scotland/bank-of-scotland-open-data/)
 
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Bank of Scotland Agentic Access](https://apis.io/agentic-access/bank-of-scotland/bank-of-scotland-agentic-access/)
+
+#### JSON Schema (18)
+
+The data models the API reads and writes.
+
+- [File](https://apis.io/schemas/bank-of-scotland/bank-of-scotland-file/)
+- [OBFundsConfirmationConsent1](https://apis.io/schemas/bank-of-scotland/bank-of-scotland-obfunds-confirmation-consent1/)
+- [OBFundsConfirmation1](https://apis.io/schemas/bank-of-scotland/bank-of-scotland-obfunds-confirmation1/)
+- [OBReadConsent1](https://apis.io/schemas/bank-of-scotland/bank-of-scotland-obread-consent1/)
+- [OBWriteDomesticConsent4](https://apis.io/schemas/bank-of-scotland/bank-of-scotland-obwrite-domestic-consent4/)
+- [OBWriteDomesticScheduledConsent4](https://apis.io/schemas/bank-of-scotland/bank-of-scotland-obwrite-domestic-scheduled-consent4/)
+- [OBWriteDomesticScheduled2](https://apis.io/schemas/bank-of-scotland/bank-of-scotland-obwrite-domestic-scheduled2/)
+- [OBWriteDomesticStandingOrderConsent5](https://apis.io/schemas/bank-of-scotland/bank-of-scotland-obwrite-domestic-standing-order-consent5/)
+- [OBWriteDomesticStandingOrder3](https://apis.io/schemas/bank-of-scotland/bank-of-scotland-obwrite-domestic-standing-order3/)
+- [OBWriteDomestic2](https://apis.io/schemas/bank-of-scotland/bank-of-scotland-obwrite-domestic2/)
+- [OBWriteFileConsent3](https://apis.io/schemas/bank-of-scotland/bank-of-scotland-obwrite-file-consent3/)
+- [OBWriteFile2](https://apis.io/schemas/bank-of-scotland/bank-of-scotland-obwrite-file2/)
+- [OBWriteInternationalConsent5](https://apis.io/schemas/bank-of-scotland/bank-of-scotland-obwrite-international-consent5/)
+- [OBWriteInternationalScheduledConsent5](https://apis.io/schemas/bank-of-scotland/bank-of-scotland-obwrite-international-scheduled-consent5/)
+- [OBWriteInternationalScheduled3](https://apis.io/schemas/bank-of-scotland/bank-of-scotland-obwrite-international-scheduled3/)
+- [OBWriteInternationalStandingOrderConsent6](https://apis.io/schemas/bank-of-scotland/bank-of-scotland-obwrite-international-standing-order-consent6/)
+- [OBWriteInternationalStandingOrder4](https://apis.io/schemas/bank-of-scotland/bank-of-scotland-obwrite-international-standing-order4/)
+- [OBWriteInternational3](https://apis.io/schemas/bank-of-scotland/bank-of-scotland-obwrite-international3/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Bank Of Scotland Context](https://apis.io/jsonld/bank-of-scotland/bank-of-scotland-context/)
+
 #### Collections (1)
 
 Postman and Open Collection request collections.
@@ -129,23 +164,29 @@ Postman and Open Collection request collections.
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
-- [Bank Of Scotland Account Info Overlay](https://apis.io/overlays/bank-of-scotland/bank-of-scotland-account-info-overlay/)
-- [Bank Of Scotland Confirmation Funds Overlay](https://apis.io/overlays/bank-of-scotland/bank-of-scotland-confirmation-funds-overlay/)
-- [Bank Of Scotland Opendata Overlay](https://apis.io/overlays/bank-of-scotland/bank-of-scotland-opendata-overlay/)
-- [Bank Of Scotland Payment Initiation Overlay](https://apis.io/overlays/bank-of-scotland/bank-of-scotland-payment-initiation-overlay/)
+- [Bank of Scotland Account Info Overlay](https://apis.io/overlays/bank-of-scotland/bank-of-scotland-account-info-overlay/)
+- [Bank of Scotland Confirmation Funds Overlay](https://apis.io/overlays/bank-of-scotland/bank-of-scotland-confirmation-funds-overlay/)
+- [Bank of Scotland Opendata Overlay](https://apis.io/overlays/bank-of-scotland/bank-of-scotland-opendata-overlay/)
+- [Bank of Scotland Payment Initiation Overlay](https://apis.io/overlays/bank-of-scotland/bank-of-scotland-payment-initiation-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Bank of Scotland API Rules](https://apis.io/rules/bank-of-scotland/bank-of-scotland-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Bank Of Scotland Authentication](https://apis.io/security/bank-of-scotland/bank-of-scotland-authentication/)
-- [Bank Of Scotland Domain Security](https://apis.io/security/bank-of-scotland/bank-of-scotland-domain-security/)
+- [Bank of Scotland Authentication](https://apis.io/security/bank-of-scotland/bank-of-scotland-authentication/)
+- [Bank of Scotland Domain Security](https://apis.io/security/bank-of-scotland/bank-of-scotland-domain-security/)
 
 #### OAuth scopes (1)
 
 The permissions the API asks for.
 
-- [Bank Of Scotland Scopes](https://apis.io/scopes/bank-of-scotland/bank-of-scotland-scopes/)
+- [Bank of Scotland Scopes](https://apis.io/scopes/bank-of-scotland/bank-of-scotland-scopes/)
 
 ## Where to find this API
 
@@ -159,18 +200,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 31.0** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 33.5** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 78.6 |
-| Contract quality | 46.9 |
-| Contract governance | 4.5 |
+| Contract quality | 53.3 |
+| Contract governance | 18.2 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 49.4 |
 | Access clarity | 0.0 |
 
-**Agent readiness 33.6** — agent-ready
+**Agent readiness 42.5** — agent-native
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -180,8 +221,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | negotiable (partial credit) |
 | Idempotency | verified |
-| Error Semantics | derived (partial credit) |
-| OpenAPI Examples | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | verified |
 | Event Surface Described | — |
 | Agent Skills | derived (partial credit) |
@@ -193,8 +234,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 31.5** — Banking & Open Finance
+**Regulatory alignment 26.8** — Banking & Open Finance
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/bank-of-scotland/](https://apis.io/providers/bank-of-scotland/).
 
